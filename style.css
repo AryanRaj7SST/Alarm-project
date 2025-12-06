@@ -1,0 +1,98 @@
+
+
+body {
+  margin: 0;
+  background: url('https://wallpapercave.com/wp/wp4294831.jpg') center/cover no-repeat fixed;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.main {
+  text-align: center;
+}
+
+#title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+#cards {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  width: 150px;
+  height: 160px;
+  color: yellow;
+  
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.card span {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.card p {
+  margin-top: 10px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+.panel {
+  margin-top: 20px;
+  background: #111;
+  padding: 20px;
+  border-radius: 15px;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+input {
+  background: #000;
+  color: #fff;
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 8px;
+  width: 100px;
+}
+
+button {
+  padding: 12px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #444;
+}
+
+
